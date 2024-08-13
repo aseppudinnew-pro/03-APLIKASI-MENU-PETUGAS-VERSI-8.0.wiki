@@ -1,0 +1,1 @@
+![APLIKASI AI ROBOT SYSTEM V.8.0](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpkXKK4nNN7HN4FKVevNssySk6aT9XVDTW46gzCUnpxOSJ1xKahr81raun0JseHh4muQxVTwqZXAgzovm0Ul-icuI9u7BD8taS_uJwWyrnewlmJmfAF-z5tXB6yRi6MqArvw6zUmON0vQfQesdCA7X7TOB3qmvbrbKhR_h_BINkfcOyJu4SAJrEV7U6m5E/s1600/ROBOT.gif)
